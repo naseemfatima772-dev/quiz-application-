@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Adda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="hero">
+    <div class="eyebrow">A new challenge every day</div>
+    <h1>Quiz Dev</h1>
+    <p id="heroSub">Pick your subject, race the timer on each question, and see your full score breakdown at the end.</p>
+  </div>
+
+  <!-- HOME SCREEN -->
+  <section class="screen active" id="screen-home">
+    <div class="subject-grid" id="subjectGrid"></div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section class="screen" id="screen-quiz">
+    <div class="quiz-topbar">
+      <div class="quiz-title" id="quizTitle">Subject</div>
+      <button class="back-btn" id="quitBtn">✕ Quit Quiz</button>
+    </div>
+    <div class="progress-row" id="progressRow"></div>
+
+    <div class="quiz-card">
+      <div class="timer-ring-wrap" id="timerRingWrap">
+        <svg viewBox="0 0 64 64">
+          <circle class="timer-ring-bg" cx="32" cy="32" r="27"></circle>
+          <circle class="timer-ring-fg" id="timerRingFg" cx="32" cy="32" r="27"></circle>
+        </svg>
+        <div class="timer-num" id="timerNum">15</div>
+      </div>
+
+      <div class="q-count" id="qCount">Question 1 of 5</div>
+      <h2 class="q-text" id="qText">Question text here</h2>
+      <div class="options" id="optionsWrap"></div>
+
+      <div class="next-row">
+        <button class="next-btn" id="nextBtn">Next Question →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT SCREEN -->
+  <section class="screen" id="screen-result">
+    <div class="result-hero">
+      <div class="score-ring">
+        <svg viewBox="0 0 180 180">
+          <circle class="score-ring-bg" cx="90" cy="90" r="78"></circle>
+          <circle class="score-ring-fg" id="scoreRingFg" cx="90" cy="90" r="78"></circle>
+        </svg>
+        <div class="score-num">
+          <span class="big" id="scoreBig">0/0</span>
+          <span class="small">Score</span>
+        </div>
+      </div>
+      <div class="result-title" id="resultTitle">Well done!</div>
+      <div class="result-sub" id="resultSub">Here's your breakdown</div>
+    </div>
+
+    <div class="breakdown" id="breakdownWrap"></div>
+
+    <div class="result-actions">
+      <button class="btn-primary" id="retryBtn">🔁 Retry Quiz</button>
+      <button class="btn-ghost" id="homeBtn">🏠 Home Page</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
